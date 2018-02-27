@@ -1,1 +1,1 @@
-Please check the website at [Website](https://hexingdashen.wixsite.com/vrforafridokta)
+Please check the website [here](https://hexingdashen.wixsite.com/vrforafridokta).
